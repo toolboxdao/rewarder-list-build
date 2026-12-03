@@ -563,6 +563,19 @@
       }
     }
   ],
+  "3X19fZ2LfPeAZBEUqepHKVc5R7ANzyGz4sCh7ySiFLZZ": [
+    {
+      "mergePool": "7HS4SymiLYXr2RJynL7L7sgtNowYEEvo8VwcNsenGWFt",
+      "quarry": "4aunX9aHjjNA5D9qUucTcxbFMvgHPUXNkmaDSXw5ZspE",
+      "replicaMint": "9FdzVN3j9cy192DJYBLrbHgmv1wN97TqFfRPaivXpmsF",
+      "rewarder": "BfbiHoXXvFkPrPNZvqvoDtxWXeVtndYvgXWvVos2XjQS",
+      "slug": "0",
+      "token": {
+        "decimals": 9,
+        "mint": "3X19fZ2LfPeAZBEUqepHKVc5R7ANzyGz4sCh7ySiFLZZ"
+      }
+    }
+  ],
   "3Xb4P1xjjrE1q2f9bERkWZkQoLy4QjnJKg1rynKxgQsr": [
     {
       "mergePool": "LJjXhfsxirFchAc1a9SvS459mLtZCV3atEk1ELRB7Jn",
@@ -2237,6 +2250,19 @@
       "token": {
         "decimals": 9,
         "mint": "7M84cjTnvitzdtpGJT38AKRnc7qkAkpQQeatqtU6Td4F"
+      }
+    }
+  ],
+  "7UCcsuFLtc81UgZet4bjMrGkyuaueUJFbpUNGQ48D9jh": [
+    {
+      "mergePool": "HU4RCVguqQs7mATLiFexfgz93LUBekqFTMkhhwkgrMpt",
+      "quarry": "1waZW76giEB7B4FQ6ZWmo4kqJWSG5ZKyt8rn9iGaDmA",
+      "replicaMint": "7Khu4L4smimGaWhP8kVpmpbb84Uc6t5VbiBRchSVbrrA",
+      "rewarder": "Da9zFp58MHJvK8zaJfhuEc7hNfibZGHkFksQ4zCbVNQK",
+      "slug": "0",
+      "token": {
+        "decimals": 9,
+        "mint": "7UCcsuFLtc81UgZet4bjMrGkyuaueUJFbpUNGQ48D9jh"
       }
     }
   ],

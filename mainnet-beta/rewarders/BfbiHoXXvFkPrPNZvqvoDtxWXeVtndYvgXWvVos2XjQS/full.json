@@ -1,0 +1,31 @@
+{
+  "authority": "6Q7Kz6TdzG6fgcyQUFnUaXZ6w7Lb3XbevwzYJvb152Lu",
+  "mintWrapper": "9Ackw2Tt8CT9bwmou3trAG8JYQKbacixFQMUheWs1qp3",
+  "quarries": [
+    {
+      "index": 0,
+      "isReplica": false,
+      "mergePool": "7HS4SymiLYXr2RJynL7L7sgtNowYEEvo8VwcNsenGWFt",
+      "primaryQuarries": [],
+      "primaryToken": {
+        "decimals": 9,
+        "mint": "3X19fZ2LfPeAZBEUqepHKVc5R7ANzyGz4sCh7ySiFLZZ"
+      },
+      "primaryTokenInfo": null,
+      "quarry": "4aunX9aHjjNA5D9qUucTcxbFMvgHPUXNkmaDSXw5ZspE",
+      "replicaMint": "9FdzVN3j9cy192DJYBLrbHgmv1wN97TqFfRPaivXpmsF",
+      "replicaQuarries": [],
+      "slug": "0",
+      "stakedToken": {
+        "decimals": 9,
+        "mint": "3X19fZ2LfPeAZBEUqepHKVc5R7ANzyGz4sCh7ySiFLZZ"
+      }
+    }
+  ],
+  "rewardsToken": {
+    "decimals": 9,
+    "mint": "GVHgetuc4f7q5mxn311fDMudb6UZqZaXQgKJTcpwi2t4"
+  },
+  "rewardsTokenInfo": null,
+  "slug": "BfbiHoXXvFkPrPNZvqvoDtxWXeVtndYvgXWvVos2XjQS"
+}

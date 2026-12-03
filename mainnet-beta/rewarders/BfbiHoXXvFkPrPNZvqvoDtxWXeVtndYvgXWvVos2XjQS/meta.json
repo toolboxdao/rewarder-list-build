@@ -1,0 +1,28 @@
+{
+  "authority": "6Q7Kz6TdzG6fgcyQUFnUaXZ6w7Lb3XbevwzYJvb152Lu",
+  "mintWrapper": "9Ackw2Tt8CT9bwmou3trAG8JYQKbacixFQMUheWs1qp3",
+  "quarries": [
+    {
+      "cached": {
+        "famineTs": "9223372036854775807",
+        "index": 0,
+        "lastUpdateTs": "1796270206",
+        "numMiners": "1",
+        "rewardsPerTokenStored": "99527231631240014",
+        "rewardsShare": "1",
+        "totalTokensDeposited": "0"
+      },
+      "index": 0,
+      "quarry": "4aunX9aHjjNA5D9qUucTcxbFMvgHPUXNkmaDSXw5ZspE",
+      "slug": "0",
+      "stakedToken": {
+        "decimals": 9,
+        "mint": "3X19fZ2LfPeAZBEUqepHKVc5R7ANzyGz4sCh7ySiFLZZ"
+      }
+    }
+  ],
+  "rewardsToken": {
+    "decimals": 9,
+    "mint": "GVHgetuc4f7q5mxn311fDMudb6UZqZaXQgKJTcpwi2t4"
+  }
+}
