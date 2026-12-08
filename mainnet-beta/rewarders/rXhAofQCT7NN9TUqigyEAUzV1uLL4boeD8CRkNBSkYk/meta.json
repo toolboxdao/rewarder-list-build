@@ -942,7 +942,7 @@
       "cached": {
         "famineTs": "9223372036854775807",
         "index": 52,
-        "lastUpdateTs": "1793942546",
+        "lastUpdateTs": "1796724745",
         "numMiners": "2436",
         "rewardsPerTokenStored": "13506529703067394903",
         "rewardsShare": "0",
@@ -1410,11 +1410,11 @@
       "cached": {
         "famineTs": "9223372036854775807",
         "index": 78,
-        "lastUpdateTs": "1790284369",
+        "lastUpdateTs": "1796695206",
         "numMiners": "460",
         "rewardsPerTokenStored": "46428464490543841270",
         "rewardsShare": "446487367",
-        "totalTokensDeposited": "91894380621"
+        "totalTokensDeposited": "86090647262"
       },
       "index": 78,
       "quarry": "2hk3Qcp1mDvGNdQuPN3GoFKaLeQ3QaGmfeg4UTtaZey7",
