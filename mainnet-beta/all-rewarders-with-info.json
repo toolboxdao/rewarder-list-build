@@ -5668,6 +5668,25 @@
           "decimals": 8,
           "mint": "n6n1FXc2gDkAhBBqMsLHzYEJ7qrcG192zYo1i6Wkr2S"
         }
+      },
+      {
+        "index": 249,
+        "isReplica": false,
+        "mergePool": "35zmEZa7ZvmkbMcpMfCfqkWTcB2Q6dCcYh1BSM7Gy9ia",
+        "primaryQuarries": [],
+        "primaryToken": {
+          "decimals": 8,
+          "mint": "DGpGSVhqcdtf1A2TzdVvcmP3hj8J95jEeLS1FdARFynV"
+        },
+        "primaryTokenInfo": null,
+        "quarry": "7T1Hnew9cmYsFcnKVpxCofFhBsMgtZnoZ1mBxb81eegh",
+        "replicaMint": "AFMHBZQ9P3P46zohbs7CZVYteTK3cHESuEqyqdJShgDa",
+        "replicaQuarries": [],
+        "slug": "249",
+        "stakedToken": {
+          "decimals": 8,
+          "mint": "DGpGSVhqcdtf1A2TzdVvcmP3hj8J95jEeLS1FdARFynV"
+        }
       }
     ],
     "rewardsToken": {

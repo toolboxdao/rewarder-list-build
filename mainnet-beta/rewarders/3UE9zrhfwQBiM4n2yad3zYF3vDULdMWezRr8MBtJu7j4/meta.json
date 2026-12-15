@@ -4483,6 +4483,24 @@
         "decimals": 8,
         "mint": "n6n1FXc2gDkAhBBqMsLHzYEJ7qrcG192zYo1i6Wkr2S"
       }
+    },
+    {
+      "cached": {
+        "famineTs": "9223372036854775807",
+        "index": 249,
+        "lastUpdateTs": "0",
+        "numMiners": "0",
+        "rewardsPerTokenStored": "0",
+        "rewardsShare": "0",
+        "totalTokensDeposited": "0"
+      },
+      "index": 249,
+      "quarry": "7T1Hnew9cmYsFcnKVpxCofFhBsMgtZnoZ1mBxb81eegh",
+      "slug": "249",
+      "stakedToken": {
+        "decimals": 8,
+        "mint": "DGpGSVhqcdtf1A2TzdVvcmP3hj8J95jEeLS1FdARFynV"
+      }
     }
   ],
   "rewardsToken": {

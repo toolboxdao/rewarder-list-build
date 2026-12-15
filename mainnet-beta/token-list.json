@@ -107,7 +107,7 @@
       "name": "wrapped-sollet"
     }
   },
-  "timestamp": "2026-12-13T23:26:11.375Z",
+  "timestamp": "2026-12-15T04:22:58.049Z",
   "tokens": [
     {
       "address": "21qs5gYkJtVSyi5VxcvYX63EwBiuzVc6uDrjoQkUQZQR",
@@ -6949,6 +6949,13 @@
       "decimals": 8,
       "name": "Token dGgc",
       "symbol": "dGgcf"
+    },
+    {
+      "address": "DGpGSVhqcdtf1A2TzdVvcmP3hj8J95jEeLS1FdARFynV",
+      "chainId": 101,
+      "decimals": 8,
+      "name": "Token DGpG",
+      "symbol": "DGpGS"
     },
     {
       "address": "DhAqdjjj8aM6wakquwCeVe6KDysShnfz9uud7bHBhHEy",

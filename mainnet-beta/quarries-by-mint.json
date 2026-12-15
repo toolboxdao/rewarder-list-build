@@ -4963,6 +4963,19 @@
       }
     }
   ],
+  "DGpGSVhqcdtf1A2TzdVvcmP3hj8J95jEeLS1FdARFynV": [
+    {
+      "mergePool": "35zmEZa7ZvmkbMcpMfCfqkWTcB2Q6dCcYh1BSM7Gy9ia",
+      "quarry": "7T1Hnew9cmYsFcnKVpxCofFhBsMgtZnoZ1mBxb81eegh",
+      "replicaMint": "AFMHBZQ9P3P46zohbs7CZVYteTK3cHESuEqyqdJShgDa",
+      "rewarder": "3UE9zrhfwQBiM4n2yad3zYF3vDULdMWezRr8MBtJu7j4",
+      "slug": "249",
+      "token": {
+        "decimals": 8,
+        "mint": "DGpGSVhqcdtf1A2TzdVvcmP3hj8J95jEeLS1FdARFynV"
+      }
+    }
+  ],
   "DHRcsSr9S4WWxqBLSEurkEWLVhiCGoooERgtWbyjuSPf": [
     {
       "mergePool": "VNXeW4kKBLrWU4yizomhzh57DiaaABXRQFWJf1uK1gV",
