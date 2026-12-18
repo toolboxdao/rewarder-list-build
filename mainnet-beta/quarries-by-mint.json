@@ -205,6 +205,19 @@
       }
     }
   ],
+  "2XSPG2sVdE9oCzZYqE4xXRd2ve3rSHLj22u6q4CdAZNe": [
+    {
+      "mergePool": "2pd2rHshit9djJQfBkX5vPoYVpuwJjVaBvcZfxgrQ642",
+      "quarry": "NyhyGwYPmPfQh6rsK8522zu2E62MAXPFxgWHPf4huRe",
+      "replicaMint": "2L9QNDggCsoMakHCZM2agktxD8uXXKkxXDCvAc91N19J",
+      "rewarder": "3UE9zrhfwQBiM4n2yad3zYF3vDULdMWezRr8MBtJu7j4",
+      "slug": "254",
+      "token": {
+        "decimals": 8,
+        "mint": "2XSPG2sVdE9oCzZYqE4xXRd2ve3rSHLj22u6q4CdAZNe"
+      }
+    }
+  ],
   "2YZbYFuwTpzbKhUZBzPKgCLpgsL48Z3ssK3KnG9ARAcN": [
     {
       "mergePool": "386iYHnpRnicfRKwTFSnLShU2GEs6Twor53rVF49jfh5",
@@ -961,6 +974,19 @@
       "token": {
         "decimals": 8,
         "mint": "4J5tgj9KEYHCC3tBVUPNbqxoQRVsetzmqcXAe7TAvSXX"
+      }
+    }
+  ],
+  "4JsXE6fgQ3zKAgb3ZUy53yeiJXFXfjTnQFGRSqximJbg": [
+    {
+      "mergePool": "5ruRxgLYsUKEA7TDcnAbgKtWpqZvHLa2MxcYVhbTqrPL",
+      "quarry": "HqXi42tASbwzGtK6sRWW2PHrKdbqAMMbJHGFLnYNFd5h",
+      "replicaMint": "6G65s3MipBVwNvqbbcYDV2CRu43wTgBYCbXGUeefVnAr",
+      "rewarder": "3UE9zrhfwQBiM4n2yad3zYF3vDULdMWezRr8MBtJu7j4",
+      "slug": "258",
+      "token": {
+        "decimals": 8,
+        "mint": "4JsXE6fgQ3zKAgb3ZUy53yeiJXFXfjTnQFGRSqximJbg"
       }
     }
   ],
@@ -1829,6 +1855,19 @@
       }
     }
   ],
+  "6bPNEGPBoJ2Ye6N999KVQ5KfZ9se9ZTWy8NsChj5LqVj": [
+    {
+      "mergePool": "7VuNjGVG9a9GYGFqxVKMqStofDFsWaRCM3XvfZB4WgYK",
+      "quarry": "5e15wNFZke7YS6GRgAgnTLTGAiuuVmgCxcTPsJk7M77b",
+      "replicaMint": "A3QLtpWWYhUnEPAGqpQ8v14tR1fDsZo1LFNrbve3MeU3",
+      "rewarder": "3UE9zrhfwQBiM4n2yad3zYF3vDULdMWezRr8MBtJu7j4",
+      "slug": "253",
+      "token": {
+        "decimals": 8,
+        "mint": "6bPNEGPBoJ2Ye6N999KVQ5KfZ9se9ZTWy8NsChj5LqVj"
+      }
+    }
+  ],
   "6bgFoezYpN67nBSbH62jhjRGB3RrfvxXNd8zHrHg6zFn": [
     {
       "mergePool": "8HmJP5L5XsLwCXbuLne2oSuu7n66SDf3kgjkB3czurET",
@@ -2198,6 +2237,19 @@
       "token": {
         "decimals": 8,
         "mint": "7AHAhXC3UPTwxVLtAha5FQ74zQsF1zVeuS5NQTXzWpcW"
+      }
+    }
+  ],
+  "7ALX88wNa8w9XFHvqf63j6iy3xprxLrzMq7JupmdAyRn": [
+    {
+      "mergePool": "GaHq3PtTCxtLnPfHR1ZxvMrfws4XDTaeUi5ruKRFFGWA",
+      "quarry": "8pGX3B1YQ5fyXraL1i7aN8VsuYuK8KEKpCApHB1pirB5",
+      "replicaMint": "VWgLE484svQtdNvWEPCYF87imB5KLpiZrF7RajupknD",
+      "rewarder": "3UE9zrhfwQBiM4n2yad3zYF3vDULdMWezRr8MBtJu7j4",
+      "slug": "256",
+      "token": {
+        "decimals": 8,
+        "mint": "7ALX88wNa8w9XFHvqf63j6iy3xprxLrzMq7JupmdAyRn"
       }
     }
   ],
@@ -3356,6 +3408,19 @@
       }
     }
   ],
+  "ANp3KJ8y9PQiccF4SJYe3Q7wP5sCtfHFoWQ5o2DwL1Kx": [
+    {
+      "mergePool": "ArE9MshFRi7bf13JaYVMNFLWi4Nq1GGjE7DAL7fn9BdL",
+      "quarry": "GKExL2F4kP7eCPJGtDiXkyLg9K7iVq8oCmNTmFpgvgka",
+      "replicaMint": "FdXmPhVgmghiK5KsknJHZ6xczevvUu7D9jUPph234tAf",
+      "rewarder": "3UE9zrhfwQBiM4n2yad3zYF3vDULdMWezRr8MBtJu7j4",
+      "slug": "251",
+      "token": {
+        "decimals": 8,
+        "mint": "ANp3KJ8y9PQiccF4SJYe3Q7wP5sCtfHFoWQ5o2DwL1Kx"
+      }
+    }
+  ],
   "APUVVYA8Xf7T1PqLyDvNxLtwQ9rRDf3RUxfMttreVzHP": [
     {
       "mergePool": "929jCUkUiKDHrd3XdpcjgrEudp79DUQThtPNDnSy997o",
@@ -3548,6 +3613,19 @@
       "token": {
         "decimals": 8,
         "mint": "AihZ1HFEPLHvqLzs9FWkAgJaR9w6i7r1i5LRqpVJFLJg"
+      }
+    }
+  ],
+  "AjMs5YxyWPhPYavxXzwt4HbNtRToXF4ZLnH54o6Woh9k": [
+    {
+      "mergePool": "pWoHqEgaLnW9cQQc8ravvKFrVwArynWfYbaSsHgVYyC",
+      "quarry": "F6ax5pq6y1ojqWVQAs45FRV5uZ2c12D3HpCoUNJ1omco",
+      "replicaMint": "J2kQ16wawxDKEecsD3Snmu8fM6Va4mkDMEa2Uwd9Cte1",
+      "rewarder": "3UE9zrhfwQBiM4n2yad3zYF3vDULdMWezRr8MBtJu7j4",
+      "slug": "252",
+      "token": {
+        "decimals": 8,
+        "mint": "AjMs5YxyWPhPYavxXzwt4HbNtRToXF4ZLnH54o6Woh9k"
       }
     }
   ],
@@ -5221,6 +5299,19 @@
       }
     }
   ],
+  "DfLUqYekocZzPDiz5K2hcmiCMA7CQvLNybCmdc9bDpzw": [
+    {
+      "mergePool": "CHZNPRsaAWLEtcLGoYT8bTvs9v6tk2e2tHQcsvpygexE",
+      "quarry": "8phX5trvv8CJx9vdDyX1EVvEeG8wZPXGUY9dTT2KaqxQ",
+      "replicaMint": "FX3skbrNQ9G4e5mfLkXgPF9qAxPy1p88v5WYHaazP7x5",
+      "rewarder": "3UE9zrhfwQBiM4n2yad3zYF3vDULdMWezRr8MBtJu7j4",
+      "slug": "255",
+      "token": {
+        "decimals": 8,
+        "mint": "DfLUqYekocZzPDiz5K2hcmiCMA7CQvLNybCmdc9bDpzw"
+      }
+    }
+  ],
   "DfSRa4BVTagZVD8SstHV4b9eHGFAfbkh233kyXGCooTk": [
     {
       "mergePool": "Fhg35bWf5ao3gtJtC3C9MsoKchSN86x9XGKBAAe2okym",
@@ -6027,6 +6118,19 @@
       "token": {
         "decimals": 8,
         "mint": "FABBC7H9BdQKV5v8rZNLHJCnMSRcZbWoR9rF3oR65FcP"
+      }
+    }
+  ],
+  "FAx6P3ES6VvyEUosJFS3p7qzWtccBwdCaUEZf3GaaWwf": [
+    {
+      "mergePool": "DXzMPYy5XgFfyHzw1wnBbJhA1T9bXYpG2EWWaGcephBP",
+      "quarry": "EWuDL45DQ16sZjteXt3NgQyTtUUR3pQEiT2azA2N5bJk",
+      "replicaMint": "8k6iAz82i5ZZDwhkw1ikgpgg1RwN54DGpNUKVSoGotwL",
+      "rewarder": "3UE9zrhfwQBiM4n2yad3zYF3vDULdMWezRr8MBtJu7j4",
+      "slug": "257",
+      "token": {
+        "decimals": 8,
+        "mint": "FAx6P3ES6VvyEUosJFS3p7qzWtccBwdCaUEZf3GaaWwf"
       }
     }
   ],

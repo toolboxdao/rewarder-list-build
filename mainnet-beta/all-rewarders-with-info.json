@@ -5706,6 +5706,158 @@
           "decimals": 8,
           "mint": "2EKbHkB8P6VvvCkTcJGsfCo367qERWuXZDWCZPFAFhX3"
         }
+      },
+      {
+        "index": 251,
+        "isReplica": false,
+        "mergePool": "ArE9MshFRi7bf13JaYVMNFLWi4Nq1GGjE7DAL7fn9BdL",
+        "primaryQuarries": [],
+        "primaryToken": {
+          "decimals": 8,
+          "mint": "ANp3KJ8y9PQiccF4SJYe3Q7wP5sCtfHFoWQ5o2DwL1Kx"
+        },
+        "primaryTokenInfo": null,
+        "quarry": "GKExL2F4kP7eCPJGtDiXkyLg9K7iVq8oCmNTmFpgvgka",
+        "replicaMint": "FdXmPhVgmghiK5KsknJHZ6xczevvUu7D9jUPph234tAf",
+        "replicaQuarries": [],
+        "slug": "251",
+        "stakedToken": {
+          "decimals": 8,
+          "mint": "ANp3KJ8y9PQiccF4SJYe3Q7wP5sCtfHFoWQ5o2DwL1Kx"
+        }
+      },
+      {
+        "index": 252,
+        "isReplica": false,
+        "mergePool": "pWoHqEgaLnW9cQQc8ravvKFrVwArynWfYbaSsHgVYyC",
+        "primaryQuarries": [],
+        "primaryToken": {
+          "decimals": 8,
+          "mint": "AjMs5YxyWPhPYavxXzwt4HbNtRToXF4ZLnH54o6Woh9k"
+        },
+        "primaryTokenInfo": null,
+        "quarry": "F6ax5pq6y1ojqWVQAs45FRV5uZ2c12D3HpCoUNJ1omco",
+        "replicaMint": "J2kQ16wawxDKEecsD3Snmu8fM6Va4mkDMEa2Uwd9Cte1",
+        "replicaQuarries": [],
+        "slug": "252",
+        "stakedToken": {
+          "decimals": 8,
+          "mint": "AjMs5YxyWPhPYavxXzwt4HbNtRToXF4ZLnH54o6Woh9k"
+        }
+      },
+      {
+        "index": 253,
+        "isReplica": false,
+        "mergePool": "7VuNjGVG9a9GYGFqxVKMqStofDFsWaRCM3XvfZB4WgYK",
+        "primaryQuarries": [],
+        "primaryToken": {
+          "decimals": 8,
+          "mint": "6bPNEGPBoJ2Ye6N999KVQ5KfZ9se9ZTWy8NsChj5LqVj"
+        },
+        "primaryTokenInfo": null,
+        "quarry": "5e15wNFZke7YS6GRgAgnTLTGAiuuVmgCxcTPsJk7M77b",
+        "replicaMint": "A3QLtpWWYhUnEPAGqpQ8v14tR1fDsZo1LFNrbve3MeU3",
+        "replicaQuarries": [],
+        "slug": "253",
+        "stakedToken": {
+          "decimals": 8,
+          "mint": "6bPNEGPBoJ2Ye6N999KVQ5KfZ9se9ZTWy8NsChj5LqVj"
+        }
+      },
+      {
+        "index": 254,
+        "isReplica": false,
+        "mergePool": "2pd2rHshit9djJQfBkX5vPoYVpuwJjVaBvcZfxgrQ642",
+        "primaryQuarries": [],
+        "primaryToken": {
+          "decimals": 8,
+          "mint": "2XSPG2sVdE9oCzZYqE4xXRd2ve3rSHLj22u6q4CdAZNe"
+        },
+        "primaryTokenInfo": null,
+        "quarry": "NyhyGwYPmPfQh6rsK8522zu2E62MAXPFxgWHPf4huRe",
+        "replicaMint": "2L9QNDggCsoMakHCZM2agktxD8uXXKkxXDCvAc91N19J",
+        "replicaQuarries": [],
+        "slug": "254",
+        "stakedToken": {
+          "decimals": 8,
+          "mint": "2XSPG2sVdE9oCzZYqE4xXRd2ve3rSHLj22u6q4CdAZNe"
+        }
+      },
+      {
+        "index": 255,
+        "isReplica": false,
+        "mergePool": "CHZNPRsaAWLEtcLGoYT8bTvs9v6tk2e2tHQcsvpygexE",
+        "primaryQuarries": [],
+        "primaryToken": {
+          "decimals": 8,
+          "mint": "DfLUqYekocZzPDiz5K2hcmiCMA7CQvLNybCmdc9bDpzw"
+        },
+        "primaryTokenInfo": null,
+        "quarry": "8phX5trvv8CJx9vdDyX1EVvEeG8wZPXGUY9dTT2KaqxQ",
+        "replicaMint": "FX3skbrNQ9G4e5mfLkXgPF9qAxPy1p88v5WYHaazP7x5",
+        "replicaQuarries": [],
+        "slug": "255",
+        "stakedToken": {
+          "decimals": 8,
+          "mint": "DfLUqYekocZzPDiz5K2hcmiCMA7CQvLNybCmdc9bDpzw"
+        }
+      },
+      {
+        "index": 256,
+        "isReplica": false,
+        "mergePool": "GaHq3PtTCxtLnPfHR1ZxvMrfws4XDTaeUi5ruKRFFGWA",
+        "primaryQuarries": [],
+        "primaryToken": {
+          "decimals": 8,
+          "mint": "7ALX88wNa8w9XFHvqf63j6iy3xprxLrzMq7JupmdAyRn"
+        },
+        "primaryTokenInfo": null,
+        "quarry": "8pGX3B1YQ5fyXraL1i7aN8VsuYuK8KEKpCApHB1pirB5",
+        "replicaMint": "VWgLE484svQtdNvWEPCYF87imB5KLpiZrF7RajupknD",
+        "replicaQuarries": [],
+        "slug": "256",
+        "stakedToken": {
+          "decimals": 8,
+          "mint": "7ALX88wNa8w9XFHvqf63j6iy3xprxLrzMq7JupmdAyRn"
+        }
+      },
+      {
+        "index": 257,
+        "isReplica": false,
+        "mergePool": "DXzMPYy5XgFfyHzw1wnBbJhA1T9bXYpG2EWWaGcephBP",
+        "primaryQuarries": [],
+        "primaryToken": {
+          "decimals": 8,
+          "mint": "FAx6P3ES6VvyEUosJFS3p7qzWtccBwdCaUEZf3GaaWwf"
+        },
+        "primaryTokenInfo": null,
+        "quarry": "EWuDL45DQ16sZjteXt3NgQyTtUUR3pQEiT2azA2N5bJk",
+        "replicaMint": "8k6iAz82i5ZZDwhkw1ikgpgg1RwN54DGpNUKVSoGotwL",
+        "replicaQuarries": [],
+        "slug": "257",
+        "stakedToken": {
+          "decimals": 8,
+          "mint": "FAx6P3ES6VvyEUosJFS3p7qzWtccBwdCaUEZf3GaaWwf"
+        }
+      },
+      {
+        "index": 258,
+        "isReplica": false,
+        "mergePool": "5ruRxgLYsUKEA7TDcnAbgKtWpqZvHLa2MxcYVhbTqrPL",
+        "primaryQuarries": [],
+        "primaryToken": {
+          "decimals": 8,
+          "mint": "4JsXE6fgQ3zKAgb3ZUy53yeiJXFXfjTnQFGRSqximJbg"
+        },
+        "primaryTokenInfo": null,
+        "quarry": "HqXi42tASbwzGtK6sRWW2PHrKdbqAMMbJHGFLnYNFd5h",
+        "replicaMint": "6G65s3MipBVwNvqbbcYDV2CRu43wTgBYCbXGUeefVnAr",
+        "replicaQuarries": [],
+        "slug": "258",
+        "stakedToken": {
+          "decimals": 8,
+          "mint": "4JsXE6fgQ3zKAgb3ZUy53yeiJXFXfjTnQFGRSqximJbg"
+        }
       }
     ],
     "rewardsToken": {

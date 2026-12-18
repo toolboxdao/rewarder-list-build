@@ -107,7 +107,7 @@
       "name": "wrapped-sollet"
     }
   },
-  "timestamp": "2026-12-17T14:50:17.357Z",
+  "timestamp": "2026-12-18T14:38:41.649Z",
   "tokens": [
     {
       "address": "21qs5gYkJtVSyi5VxcvYX63EwBiuzVc6uDrjoQkUQZQR",
@@ -534,6 +534,13 @@
         "saber-mkt-luna",
         "wormhole-v1"
       ]
+    },
+    {
+      "address": "2XSPG2sVdE9oCzZYqE4xXRd2ve3rSHLj22u6q4CdAZNe",
+      "chainId": 101,
+      "decimals": 8,
+      "name": "Token 2XSP",
+      "symbol": "2XSPG"
     },
     {
       "address": "2YZbYFuwTpzbKhUZBzPKgCLpgsL48Z3ssK3KnG9ARAcN",
@@ -1315,6 +1322,13 @@
       "symbol": "4jL2h"
     },
     {
+      "address": "4JsXE6fgQ3zKAgb3ZUy53yeiJXFXfjTnQFGRSqximJbg",
+      "chainId": 101,
+      "decimals": 8,
+      "name": "Token 4JsX",
+      "symbol": "4JsXE"
+    },
+    {
       "address": "4KNVn9evktTTR8ia29GkHbAqNs6myUXyHNTq6HMeWaoE",
       "chainId": 101,
       "decimals": 8,
@@ -1992,6 +2006,13 @@
       "symbol": "6bgFo"
     },
     {
+      "address": "6bPNEGPBoJ2Ye6N999KVQ5KfZ9se9ZTWy8NsChj5LqVj",
+      "chainId": 101,
+      "decimals": 8,
+      "name": "Token 6bPN",
+      "symbol": "6bPNE"
+    },
+    {
       "address": "6c4RobQAeQWjumKW7F8g32xVC6rYMjtu4KyzkihHMH7i",
       "chainId": 101,
       "decimals": 6,
@@ -2482,6 +2503,13 @@
       "decimals": 8,
       "name": "Token 7AHA",
       "symbol": "7AHAh"
+    },
+    {
+      "address": "7ALX88wNa8w9XFHvqf63j6iy3xprxLrzMq7JupmdAyRn",
+      "chainId": 101,
+      "decimals": 8,
+      "name": "Token 7ALX",
+      "symbol": "7ALX8"
     },
     {
       "address": "7b7BYVDzZs5jDSs5yuiZEngPwLmD6AeyZ5mQe1Lj1F5u",
@@ -4309,6 +4337,13 @@
       "symbol": "Ajab9"
     },
     {
+      "address": "AjMs5YxyWPhPYavxXzwt4HbNtRToXF4ZLnH54o6Woh9k",
+      "chainId": 101,
+      "decimals": 8,
+      "name": "Token AjMs",
+      "symbol": "AjMs5"
+    },
+    {
       "address": "AkhdZGVbJXPuQZ53u2LrimCjkRP6ZyxG1SoM85T98eE1",
       "chainId": 101,
       "decimals": 8,
@@ -4625,6 +4660,13 @@
       "decimals": 6,
       "name": "Token AMBg",
       "symbol": "AMBgy"
+    },
+    {
+      "address": "ANp3KJ8y9PQiccF4SJYe3Q7wP5sCtfHFoWQ5o2DwL1Kx",
+      "chainId": 101,
+      "decimals": 8,
+      "name": "Token ANp3",
+      "symbol": "ANp3K"
     },
     {
       "address": "aoooXdSCSi4D3hNtYffJtkktXuy4uPMe4pMJqFkA7XL",
@@ -6924,6 +6966,13 @@
       ]
     },
     {
+      "address": "DfLUqYekocZzPDiz5K2hcmiCMA7CQvLNybCmdc9bDpzw",
+      "chainId": 101,
+      "decimals": 8,
+      "name": "Token DfLU",
+      "symbol": "DfLUq"
+    },
+    {
       "address": "DfSRa4BVTagZVD8SstHV4b9eHGFAfbkh233kyXGCooTk",
       "chainId": 101,
       "decimals": 6,
@@ -8247,6 +8296,13 @@
         "saber-mkt-btc",
         "saber-dec-wrapped"
       ]
+    },
+    {
+      "address": "FAx6P3ES6VvyEUosJFS3p7qzWtccBwdCaUEZf3GaaWwf",
+      "chainId": 101,
+      "decimals": 8,
+      "name": "Token FAx6",
+      "symbol": "FAx6P"
     },
     {
       "address": "FbFfqrx39vPu7nvPeomiwdy8sA5GKdCSkumpUcGhHWq6",

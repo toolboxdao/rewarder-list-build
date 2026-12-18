@@ -1,0 +1,33 @@
+{
+  "quarry": {
+    "index": 251,
+    "isReplica": false,
+    "mergePool": "ArE9MshFRi7bf13JaYVMNFLWi4Nq1GGjE7DAL7fn9BdL",
+    "primaryQuarries": [],
+    "primaryToken": {
+      "decimals": 8,
+      "mint": "ANp3KJ8y9PQiccF4SJYe3Q7wP5sCtfHFoWQ5o2DwL1Kx"
+    },
+    "primaryTokenInfo": null,
+    "quarry": "GKExL2F4kP7eCPJGtDiXkyLg9K7iVq8oCmNTmFpgvgka",
+    "replicaMint": "FdXmPhVgmghiK5KsknJHZ6xczevvUu7D9jUPph234tAf",
+    "replicaQuarries": [],
+    "slug": "251",
+    "stakedToken": {
+      "decimals": 8,
+      "mint": "ANp3KJ8y9PQiccF4SJYe3Q7wP5sCtfHFoWQ5o2DwL1Kx"
+    }
+  },
+  "rewarder": {
+    "authority": "DQP4cuy1EbX1QZwAMj72W5Czd9koCfk5YXUrSQEd6dK8",
+    "mintWrapper": "HvY81TK1ESa1D6bPHkNfFkWR2XrYwaRkwe7xMtwyZ4DL",
+    "rewardsToken": {
+      "decimals": 6,
+      "mint": "3cDRtoxDzbeHM63bunnbC6HehUo5R6KT69dSEHzzGrn6"
+    },
+    "rewardsTokenInfo": null,
+    "slug": "3UE9zrhfwQBiM4n2yad3zYF3vDULdMWezRr8MBtJu7j4"
+  },
+  "stakedToken": null,
+  "underlyingTokens": []
+}
