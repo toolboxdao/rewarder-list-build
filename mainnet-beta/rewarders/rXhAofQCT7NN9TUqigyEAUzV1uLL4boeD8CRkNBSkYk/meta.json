@@ -1212,11 +1212,11 @@
       "cached": {
         "famineTs": "9223372036854775807",
         "index": 67,
-        "lastUpdateTs": "1794992308",
+        "lastUpdateTs": "1797625073",
         "numMiners": "460",
         "rewardsPerTokenStored": "7475768818552995193688",
         "rewardsShare": "19409",
-        "totalTokensDeposited": "19032102172"
+        "totalTokensDeposited": "19005743487"
       },
       "index": 67,
       "quarry": "C7faBVAJad3obMyRxXn8dqbDJT7TT2A4oidKeELCMckp",
@@ -1464,11 +1464,11 @@
       "cached": {
         "famineTs": "9223372036854775807",
         "index": 81,
-        "lastUpdateTs": "1797589826",
+        "lastUpdateTs": "1797624129",
         "numMiners": "1703",
         "rewardsPerTokenStored": "935583010387845630",
         "rewardsShare": "19409",
-        "totalTokensDeposited": "211994366618"
+        "totalTokensDeposited": "211971486639"
       },
       "index": 81,
       "quarry": "6rX9t63n4fWGr5AAJ2hEsuGH47UEee8dthZcJMrmbai2",
@@ -1644,11 +1644,11 @@
       "cached": {
         "famineTs": "9223372036854775807",
         "index": 91,
-        "lastUpdateTs": "1781972622",
+        "lastUpdateTs": "1797669590",
         "numMiners": "1299",
         "rewardsPerTokenStored": "15849966240612357450432",
         "rewardsShare": "115178129334730",
-        "totalTokensDeposited": "34057258341"
+        "totalTokensDeposited": "33565641099"
       },
       "index": 91,
       "quarry": "H6TWopq51MkjYqtCy8xTRJrzm88esDWoNVpL87Akybwn",
@@ -1680,11 +1680,11 @@
       "cached": {
         "famineTs": "9223372036854775807",
         "index": 93,
-        "lastUpdateTs": "1788262218",
+        "lastUpdateTs": "1797623490",
         "numMiners": "794",
         "rewardsPerTokenStored": "34499594506310956250",
         "rewardsShare": "0",
-        "totalTokensDeposited": "100419044732"
+        "totalTokensDeposited": "100387880791"
       },
       "index": 93,
       "quarry": "CavJJ3MoNvLAVd1vzGTiQk3F8D9gycvV9teyGGWCG6J9",
