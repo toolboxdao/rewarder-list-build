@@ -186,9 +186,9 @@
       "cached": {
         "famineTs": "9223372036854775807",
         "index": 10,
-        "lastUpdateTs": "1786711190",
+        "lastUpdateTs": "1798685744",
         "numMiners": "229",
-        "rewardsPerTokenStored": "65485362780144717783289470",
+        "rewardsPerTokenStored": "71162806189106198322765019",
         "rewardsShare": "41713547907088950",
         "totalTokensDeposited": "53041182750"
       },
@@ -240,9 +240,9 @@
       "cached": {
         "famineTs": "9223372036854775807",
         "index": 13,
-        "lastUpdateTs": "1679497414",
+        "lastUpdateTs": "1798685759",
         "numMiners": "15",
-        "rewardsPerTokenStored": "3172263648555713897885910",
+        "rewardsPerTokenStored": "3197563607690060949196276",
         "rewardsShare": "109375257483",
         "totalTokensDeposited": "310643732"
       },
@@ -330,9 +330,9 @@
       "cached": {
         "famineTs": "9223372036854775807",
         "index": 18,
-        "lastUpdateTs": "1790284589",
+        "lastUpdateTs": "1798685761",
         "numMiners": "113",
-        "rewardsPerTokenStored": "15807949491220774640597709",
+        "rewardsPerTokenStored": "16760261912191875201881932",
         "rewardsShare": "166793552183945",
         "totalTokensDeposited": "887093143"
       },
@@ -420,7 +420,7 @@
       "cached": {
         "famineTs": "9223372036854775807",
         "index": 23,
-        "lastUpdateTs": "1703775073",
+        "lastUpdateTs": "1798685708",
         "numMiners": "157",
         "rewardsPerTokenStored": "42620915921254610441276",
         "rewardsShare": "0",
@@ -438,9 +438,9 @@
       "cached": {
         "famineTs": "9223372036854775807",
         "index": 24,
-        "lastUpdateTs": "1699854882",
+        "lastUpdateTs": "1798685710",
         "numMiners": "107",
-        "rewardsPerTokenStored": "122524042283973207958",
+        "rewardsPerTokenStored": "122524674896506484209",
         "rewardsShare": "29517628",
         "totalTokensDeposited": "2780133344390"
       },
